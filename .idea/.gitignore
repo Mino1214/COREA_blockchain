@@ -1,0 +1,20 @@
+# Rust build artifacts
+/target/
+/**/*.rs.bk
+
+# IntelliJ IDEA / RustRover
+.idea/
+/*.iml
+/shelf/
+/workspace.xml
+
+# Editor-based HTTP client
+/httpRequests/
+
+# Datasource local storage
+/dataSources/
+/dataSources.local.xml
+
+# OS-specific
+.DS_Store
+Thumbs.db
